@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Dayana ❤️</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Montserrat:wght@300&display=swap');
+
+        body {
+            background-color: #ffeef2; /* Un rosa muy clarito */
+            color: #333;
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .container {
+            background: white;
+            max-width: 600px;
+            margin: 40px 20px;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 2;
+        }
+
+        h1 {
+            font-family: 'Caveat', cursive;
+            color: #ff4d6d;
+            text-align: center;
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .texto-principal {
+            font-family: 'Caveat', cursive;
+            font-size: 1.4rem;
+            line-height: 1.6;
+            white-space: pre-wrap; /* Mantiene tus saltos de línea */
+            color: #444;
+        }
+
+        .firma {
+            font-weight: bold;
+            color: #ff4d6d;
+            text-align: center;
+            margin-top: 30px;
+            font-size: 1.6rem;
+        }
+
+        /* Efecto de corazones cayendo */
+        .heart {
+            position: fixed;
+            top: -10vh;
+            font-size: 1.5rem;
+            user-select: none;
+            z-index: 1;
+            animation: fall linear forwards;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(110vh);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Nuestra Historia</h1>
+        
+        <div class="texto-principal">
+Todo empezó en la madrugada del 8 de Septiembre del 2025 a las 3:57 a.m. cuando vo me mandaste mensaje por qué habías comentado ‘alguien para socializar? Habló hasta con los codos 😭😭’. Y empezamos a conocernos; primero empezamos hablando de pues lo común xd, cosas como de qué edad tengo, que si me llamaba kato o era apodo xd. 
+
+Y como agarras confianza rápido, me empezaste a contar cosas. Por ejemplo, me empezaste a contar una anécdota graciosa de que fuiste una pollería; iba a poner tu anécdota pero ya te la haz de saber. Así fue todo bien y luego me pediste mi user de roblox y vo me dijiste el tuyo. Y así vo me mandaste soli y tú me preguntaste si si era ese y yo te dije que no, y pero si era yo xd, era bromita y ya después si jugamos evade (aún que no fue mucho tiempo xd). 
+
+Ya luego vo me dijiste que te pasara mi número y te hice casó xd y me mandaste un audio que decía que me ibas a secuestrar jakajakakakkak. Y de hay empezamos a hablar un poco por WhatsApp, por qué al poco tiempo me dejaste de hablar como por un mes kakakakkakaka. Después, hasta el 13 de Febrero volvimos a hablar un poco por queme mandaste mensaje diciendo ‘me gustan los therians’ y de hay nos saltamos hasta el 23 de Febrero que hay ahora sí empezamos a volver a hablar bien. 
+
+Y nuestro tema de conversación fue casi lo mismo que lo del dia 1 por qué vo no se acordaba de nada de mi. Después el 24 de Septiembre jugamos mm2 y por culpa de una random te sentiste excluida, pero al siguiente día jugamos distrito de violencia y ambos nos la pasamos bien y asi fue todo. 
+
+Y saltándonos hasta el 14 de Marzo paso algo que hizo un antes y un después, que sería el día en el que alguien se me declaro a las 10:56p.m. y yo le correspondí a ella pero hasta el 15 de Marzo a las 10:22 fuimos oficialmente pareja. Y desde ese entonces hasta ahora la he amado con todo mi corazón y se ha vuelto en mi persona favorita sin duda alguna y jamás la cambiaría por nada en el mundo. 
+
+Algo curioso es como fue avanzando todo: de primero de ser “amigos” por qué me ghosteo por un mes, a ser amigos xd y luego de eso a ser novios. Me parece algo increíble y jamas la dejaría de amar por qué ella es todo lo que he llegado a pedir, ella es simplemente unica. Y cambiando el tema un poco quisiera que ella sepa que a ella la amo con todo mi corazón. Aun que algunas veces me he equivocado, siempre buscaré la forma de enmendar mis errores cueste lo que cueste por que la amo.
+        </div>
+
+        <div class="firma">
+Dayana, eres lo mejor que me ha pasado, te amo, siempre lo diré y jamás me cansaré de decirlo. No importa cuántas veces me den a elegir entre a otra persona o a vo, siempre sin dudarlo te eligiere a ti Dayana. Te amo.
+        </div>
+    </div>
+
+    <script>
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = '❤️';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 3 + 2 + 's';
+            heart.style.opacity = Math.random();
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 5000);
+        }
+
+        setInterval(createHeart, 300);
+    </script>
+</body>
+</html>
